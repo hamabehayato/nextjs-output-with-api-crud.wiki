@@ -3,7 +3,7 @@
 ブラウザ上にAPI仕様を表示させる方法
 
 表示するAPI仕様書のファイル
-https://github.com/hamabehayato/nextjs-qiita-copy-app/blob/main/api-server/openapi/openapi-spec.yaml
+https://github.com/hamabehayato/nextjs-qiita-copy-app/blob/master/api-server/openapi/openapi-spec.yaml
 上記yamlファイルをdockerで起動させてブラウザ上に表示させます。
 
 環境構築
